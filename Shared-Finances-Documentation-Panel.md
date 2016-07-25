@@ -1,5 +1,3 @@
-Welcome to the sharedFinances wiki!
-
 # Application Overview
 Shared finances is a simple tool to manage shared debts such as household expenses. 
 Shared finances is ideal for: 
