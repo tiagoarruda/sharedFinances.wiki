@@ -16,6 +16,11 @@ This page will list all architectural dependencies. If there's any change to the
 * Integrates with Angular.
 
 ## Back end technology
+### NodeJS - express
+Hardest decision. There are several technologies (some are even more solid such as java) that  could deliver all requirements, but with node we can reuse code on the client if necessary, it's also faster.
+* Performance - One of the major requirements of the project.
+* Compatibility with AngularJS
+
 ### Mongo DB
 * NoSQL
 * Integrates well with Angular
