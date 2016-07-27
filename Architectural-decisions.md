@@ -24,3 +24,9 @@ Hardest decision. There are several technologies (some are even more solid such 
 ### Mongo DB
 * NoSQL
 * Integrates well with Angular
+
+# CI technologies
+## Jenkins
+* Open source
+* Hundreds of plugins
+* Probably can build all sub-projects as a standard solution
