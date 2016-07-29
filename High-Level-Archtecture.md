@@ -1,0 +1,5 @@
+# SharedResourcesWEB
+
+# Client
+
+# Mobile App
