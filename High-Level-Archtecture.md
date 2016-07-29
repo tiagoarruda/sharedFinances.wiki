@@ -1,3 +1,5 @@
+![High Level Archtecture](http://i.imgur.com/hvwh421.png)
+
 # SharedResourcesWEB
 Application server.
 
