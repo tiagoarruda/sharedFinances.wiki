@@ -1,4 +1,5 @@
 ![High Level Archtecture](http://i.imgur.com/hvwh421.png)
+[Link to delete image](https://www.draw.io/imgur?delete=GGhhChxFTcFAt1p)
 
 # SharedResourcesWEB
 Application server.
