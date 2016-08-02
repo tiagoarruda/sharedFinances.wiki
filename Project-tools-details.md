@@ -1,4 +1,4 @@
-# Infrastructured
+# Infrastructure
 * Amazon AWS
 
 # Design
