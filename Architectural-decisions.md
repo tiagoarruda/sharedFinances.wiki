@@ -30,6 +30,7 @@ Hardest decision. There are several technologies (some are even more solid such 
 * Open source
 * Hundreds of plugins
 * Probably can build all sub-projects as a standard solution
+
 ## AWS Mobile Services
 * App testing support with many devices
 * App sign in/sign up as a service
