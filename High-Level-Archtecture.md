@@ -15,11 +15,11 @@ Application server.
 * Stores user data.
 
 # Client
-* Client side web application built with AngularJS2.
+* Client side web application built with React.
 * Display user data.
 * Dynamic user interface.
 
 # Mobile App
-* IONIC hybrid app for Android and IOS.
+* React Native app for Android and IOS.
 * Display user data.
 * Dynamic user interface.
