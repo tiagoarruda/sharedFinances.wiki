@@ -1,4 +1,3 @@
-![High Level Archtecture]
 
 # SharedResourcesWEB
 Application server.
