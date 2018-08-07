@@ -39,3 +39,9 @@ This service will manage our interface endpoints and redirect traffic to Lambda 
 * App testing support with many devices
 * App sign in/sign up as a service
 * etc: https://aws.amazon.com/mobile/
+
+# Cross cutting conserns
+* Security
+** Cryptography for sensitive data
+** Login with facebook/google and email
+* Logs
