@@ -15,9 +15,9 @@ This page will list all architectural dependencies. If there's any change to the
 
 ## Back end technology
 ### NodeJS - express (will be re-evalueted)
-Hardest decision. There are several technologies (some are even more solid such as java) that  could deliver all requirements, but with node we can reuse code on the client if necessary, it's also faster.
+Hardest decision. There are several technologies (some are even more solid such as java) that  could deliver all requirements.
 * Performance - One of the major requirements of the project.
-* Compatibility with AngularJS
+* Simplicity
 
 ### AWS Lambda
 Will be used for simple functions that are used frequently. This option is pretty cheap and useful.
@@ -25,9 +25,9 @@ Will be used for simple functions that are used frequently. This option is prett
 ### AWS API Gateway
 This service will manage our interface endpoints and redirect traffic to Lambda functions or Restful services.
 
-### Mongo DB
-* NoSQL
-* Integrates well with Angular
+### Relational DB
+* MySQL
+* PostgreSQL
 
 # CI technologies
 ## Jenkins
