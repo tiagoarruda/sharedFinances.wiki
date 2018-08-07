@@ -14,10 +14,16 @@ This page will list all architectural dependencies. If there's any change to the
 * Reuse of front end component created with React
 
 ## Back end technology
-### NodeJS - express
+### NodeJS - express (will be re-evalueted)
 Hardest decision. There are several technologies (some are even more solid such as java) that  could deliver all requirements, but with node we can reuse code on the client if necessary, it's also faster.
 * Performance - One of the major requirements of the project.
 * Compatibility with AngularJS
+
+### AWS Lambda
+Will be used for simple functions that are used frequently. This option is pretty cheap and useful.
+
+### AWS API Gateway
+This service will manage our interface endpoints and redirect traffic to Lambda functions or Restful services.
 
 ### Mongo DB
 * NoSQL
