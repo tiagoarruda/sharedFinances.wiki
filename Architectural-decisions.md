@@ -6,14 +6,12 @@ This page will list all architectural dependencies. If there's any change to the
 ### HTML5
 * Support several devices such as mobile and desktop. 
 * Attend to the requirement "App needs to be responsive".
-### AngularJS 2
+### React
 * Largely used javascript platform. 
 * Can deliver all requirements. 
-* Integrates with IONIC.
 
-### IONIC
-* CrossPlatforms mobile framework.
-* Integrates with Angular.
+### Reactive Native
+* Reuse of front end component created with React
 
 ## Back end technology
 ### NodeJS - express
