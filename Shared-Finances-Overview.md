@@ -2,7 +2,7 @@
 Shared finances is a simple tool to manage shared debts such as household expenses. 
 Shared finances is ideal for: 
 * Anyone who wants a simple an powerful interface to manage it's expenses
-* Couples who want to share household expenses
+* Families who want to share household expenses
 * Team leaders that want it's members to be informed of expenses
 * Groups that want to manage common expenses or savings/investments
 
